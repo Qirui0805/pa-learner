@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(.venv/bin/pip list:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run:*)",
+      "Bash(.venv/bin/python3 -m pip install --upgrade pip)",
+      "Bash(.venv/bin/python3 -c \"import backend.main; print\\('OK'\\)\" 2>&1)",
+      "Bash(.venv/bin/python3 --version)",
+      "Bash(chmod:*)"
+    ]
+  }
+}

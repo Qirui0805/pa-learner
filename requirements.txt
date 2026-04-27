@@ -1,0 +1,14 @@
+fastapi==0.115.6
+uvicorn[standard]==0.30.6
+pydantic==2.7.4
+aiosqlite==0.20.0
+pandas==2.2.2
+pyarrow==16.1.0
+python-multipart==0.0.9
+Pillow==11.3.0
+imageio-ffmpeg==0.6.0
+faster-whisper==1.2.1
+rapidocr-onnxruntime==1.4.4
+akshare
+python-binance==1.0.19
+yfinance==0.2.40
